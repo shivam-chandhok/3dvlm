@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Virtualenvs ---
+.venv/
+venv/
+env/
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Experiment / training artefacts ---
+wandb/
+logs/
+slurm-*.out
+slurm-*.err
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# --- Data (kept outside repo; only tiny samples in dummy_data/ are tracked) ---
+scannet_frames_25k/
+data_prepared/
+*.zip
+*.tar
+*.tar.gz
+
+# --- Misc ---
+.env
+.env.*

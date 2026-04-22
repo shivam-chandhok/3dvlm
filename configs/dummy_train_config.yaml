@@ -1,0 +1,46 @@
+# ============================================================
+# Dummy Training Config — validates the full pipeline with
+# synthetic data on 1 GPU before using real ScanNet/ScanQA.
+# ============================================================
+
+# --- Model ---
+model:
+  llm_name: "Qwen/Qwen2-0.5B"
+  vggt_model_id: "facebook/VGGT-1B"
+  num_visual_tokens: 64
+  dtype: "bfloat16"
+
+# --- LoRA ---
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules:
+    - "q_proj"
+    - "v_proj"
+
+# --- Data (dummy) ---
+data:
+  train_json: "./dummy_data/ScanQA_v1.0_train.json"
+  val_json: "./dummy_data/ScanQA_v1.0_val.json"
+  manifest_json: "./dummy_data/frame_manifest.json"
+  num_views: 4
+  max_seq_len: 64
+  num_workers: 0
+
+# --- Training (small, fast) ---
+training:
+  epochs: 2
+  batch_size_per_gpu: 2
+  gradient_accumulation_steps: 1
+  learning_rate: 2.0e-4
+  weight_decay: 0.01
+  warmup_steps: 2
+  max_grad_norm: 1.0
+  seed: 42
+
+# --- Checkpointing ---
+checkpoint:
+  save_dir: "./checkpoints_dummy"
+  save_every_epoch: true
+  log_every_steps: 1

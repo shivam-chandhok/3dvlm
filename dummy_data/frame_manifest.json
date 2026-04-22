@@ -1,0 +1,42 @@
+{
+  "scene0000_00": [
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0000_00/color/0.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0000_00/color/100.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0000_00/color/200.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0000_00/color/300.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0000_00/color/400.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0000_00/color/500.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0000_00/color/600.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0000_00/color/700.jpg"
+  ],
+  "scene0001_00": [
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0001_00/color/0.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0001_00/color/100.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0001_00/color/200.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0001_00/color/300.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0001_00/color/400.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0001_00/color/500.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0001_00/color/600.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0001_00/color/700.jpg"
+  ],
+  "scene0002_00": [
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0002_00/color/0.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0002_00/color/100.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0002_00/color/200.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0002_00/color/300.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0002_00/color/400.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0002_00/color/500.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0002_00/color/600.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0002_00/color/700.jpg"
+  ],
+  "scene0003_00": [
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0003_00/color/0.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0003_00/color/100.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0003_00/color/200.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0003_00/color/300.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0003_00/color/400.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0003_00/color/500.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0003_00/color/600.jpg",
+    "/home/mila/c/chandhos/3d_vlm/dummy_data/frames/scene0003_00/color/700.jpg"
+  ]
+}

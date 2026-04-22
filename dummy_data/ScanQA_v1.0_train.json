@@ -1,0 +1,162 @@
+[
+  {
+    "scene_id": "scene0000_00",
+    "question": "What color is the wall?",
+    "answers": [
+      "white",
+      "off-white"
+    ]
+  },
+  {
+    "scene_id": "scene0000_00",
+    "question": "How many chairs are there?",
+    "answers": [
+      "two",
+      "2"
+    ]
+  },
+  {
+    "scene_id": "scene0000_00",
+    "question": "What is on the table?",
+    "answers": [
+      "a laptop",
+      "laptop"
+    ]
+  },
+  {
+    "scene_id": "scene0000_00",
+    "question": "Is there a window in the room?",
+    "answers": [
+      "yes",
+      "yes there is"
+    ]
+  },
+  {
+    "scene_id": "scene0000_00",
+    "question": "What is the floor made of?",
+    "answers": [
+      "wood",
+      "wooden"
+    ]
+  },
+  {
+    "scene_id": "scene0001_00",
+    "question": "Where is the lamp?",
+    "answers": [
+      "on the desk",
+      "next to the bed"
+    ]
+  },
+  {
+    "scene_id": "scene0001_00",
+    "question": "What shape is the rug?",
+    "answers": [
+      "rectangular",
+      "rectangle"
+    ]
+  },
+  {
+    "scene_id": "scene0001_00",
+    "question": "How many doors can you see?",
+    "answers": [
+      "one",
+      "1"
+    ]
+  },
+  {
+    "scene_id": "scene0001_00",
+    "question": "Is the room bright or dark?",
+    "answers": [
+      "bright",
+      "well lit"
+    ]
+  },
+  {
+    "scene_id": "scene0001_00",
+    "question": "What furniture is near the wall?",
+    "answers": [
+      "a bookshelf",
+      "shelf"
+    ]
+  },
+  {
+    "scene_id": "scene0002_00",
+    "question": "What color is the wall?",
+    "answers": [
+      "white",
+      "off-white"
+    ]
+  },
+  {
+    "scene_id": "scene0002_00",
+    "question": "How many chairs are there?",
+    "answers": [
+      "two",
+      "2"
+    ]
+  },
+  {
+    "scene_id": "scene0002_00",
+    "question": "What is on the table?",
+    "answers": [
+      "a laptop",
+      "laptop"
+    ]
+  },
+  {
+    "scene_id": "scene0002_00",
+    "question": "Is there a window in the room?",
+    "answers": [
+      "yes",
+      "yes there is"
+    ]
+  },
+  {
+    "scene_id": "scene0002_00",
+    "question": "What is the floor made of?",
+    "answers": [
+      "wood",
+      "wooden"
+    ]
+  },
+  {
+    "scene_id": "scene0003_00",
+    "question": "Where is the lamp?",
+    "answers": [
+      "on the desk",
+      "next to the bed"
+    ]
+  },
+  {
+    "scene_id": "scene0003_00",
+    "question": "What shape is the rug?",
+    "answers": [
+      "rectangular",
+      "rectangle"
+    ]
+  },
+  {
+    "scene_id": "scene0003_00",
+    "question": "How many doors can you see?",
+    "answers": [
+      "one",
+      "1"
+    ]
+  },
+  {
+    "scene_id": "scene0003_00",
+    "question": "Is the room bright or dark?",
+    "answers": [
+      "bright",
+      "well lit"
+    ]
+  },
+  {
+    "scene_id": "scene0003_00",
+    "question": "What furniture is near the wall?",
+    "answers": [
+      "a bookshelf",
+      "shelf"
+    ]
+  }
+]

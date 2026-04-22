@@ -1,0 +1,51 @@
+# ============================================================
+# 3D VLM Training Configuration
+# ============================================================
+
+# --- Model ---
+model:
+  llm_name: "Qwen/Qwen2-0.5B"
+  vggt_model_id: "facebook/VGGT-1B"
+  num_visual_tokens: 64
+  dtype: "bfloat16"
+
+# --- LoRA ---
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules:
+    - "q_proj"
+    - "v_proj"
+
+# --- Data ---
+data:
+  train_json: "/home/mila/c/chandhos/scratch/scannet/ScanQA_v1.0_train.json"
+  val_json: "/home/mila/c/chandhos/scratch/scannet/ScanQA_v1.0_val.json"
+  manifest_json: "/home/mila/c/chandhos/scratch/scannet/frame_manifest.json"
+  num_views: 16
+  max_seq_len: 256
+  num_workers: 4
+
+# --- Training ---
+training:
+  epochs: 10
+  batch_size_per_gpu: 2
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-4
+  weight_decay: 0.01
+  warmup_steps: 100
+  max_grad_norm: 1.0
+  seed: 42
+
+# --- Logging ---
+wandb:
+  enabled: true
+  project: "3d-vlm"
+  run_name: null  # auto-generated if null
+
+# --- Checkpointing ---
+checkpoint:
+  save_dir: "/home/mila/c/chandhos/scratch/scannet/checkpoints"
+  save_every_epoch: true
+  log_every_steps: 20

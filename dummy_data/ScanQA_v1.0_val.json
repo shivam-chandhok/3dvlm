@@ -1,0 +1,34 @@
+[
+  {
+    "scene_id": "scene0000_00",
+    "question": "What color is the wall?",
+    "answers": [
+      "white",
+      "off-white"
+    ]
+  },
+  {
+    "scene_id": "scene0000_00",
+    "question": "How many chairs are there?",
+    "answers": [
+      "two",
+      "2"
+    ]
+  },
+  {
+    "scene_id": "scene0000_00",
+    "question": "What is on the table?",
+    "answers": [
+      "a laptop",
+      "laptop"
+    ]
+  },
+  {
+    "scene_id": "scene0000_00",
+    "question": "Is there a window in the room?",
+    "answers": [
+      "yes",
+      "yes there is"
+    ]
+  }
+]
