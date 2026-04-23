@@ -124,6 +124,10 @@ Follow these steps in exact order. The pipeline is split into two phases: first 
 
 8. **Evaluate on the validation set.** Run `python inference.py --checkpoint_dir ./checkpoints/epoch_10 --val_json ./data_prepared/ScanQA_v1.0_val.json --manifest_json ./data_prepared/frame_manifest.json --output ./eval_results.json`. This iterates over all 4675 val samples, generates a prediction for each, and reports two metrics: **Exact Match** (normalized prediction equals any ground truth answer) and **Relaxed Match** (ground truth is a substring of the prediction or vice versa). Use `--max_samples N` for a quick check on a random subset. Results are saved to the `--output` JSON with per-sample predictions for further analysis.
 
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
 ## Project Structure
 
 ```
